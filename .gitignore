@@ -1,0 +1,21 @@
+# Generated output — user's own primers
+output/
+
+# Downloaded card images — re-downloadable via download_images.py
+images/
+
+# User's private decklists
+data/decks/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

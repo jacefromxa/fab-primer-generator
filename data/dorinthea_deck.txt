@@ -1,0 +1,46 @@
+Name: Calling: Las Vegas 3rd 🇺🇸
+Hero: Dorinthea Ironsong
+Format: Classic Constructed
+
+Arena cards
+1x Balance of Justice
+1x Braveforge Bracers
+1x Crown of Providence
+1x Dawnblade
+1x Grains of Bloodspill
+1x Helm of Astral Sanctuary
+1x Kabuto of Imperial Authority
+1x Nullrune Hood
+1x Refraction Bolters
+
+Deck cards
+3x Blade Flurry (red)
+2x Dauntless (red)
+1x Gleam of the Blade (red)
+3x Ironsong Response (red)
+3x Jagged Edge (red)
+3x Puncture (red)
+1x Shelter from the Storm (red)
+2x Sigil of Solace (red)
+2x Sink Below (red)
+2x Spoils of War (red)
+3x Steelblade Supremacy (red)
+2x Swordmaster's Shine (red)
+3x Unsheathed (red)
+3x Warrior's Valor (red)
+3x Glistening Steelblade (yellow)
+3x Ironsong Determination (yellow)
+3x Singing Steelblade (yellow)
+3x Twinning Blade (yellow)
+1x Authority of Ataya (blue)
+1x Backside of the Blade (blue)
+3x Beat of the Ironsong (blue)
+3x Glint the Quicksilver (blue)
+1x Goblet of Bloodrun Wine (blue)
+3x Hit and Run (blue)
+2x Nasty Surprise (blue)
+3x Nip at the Heels (blue)
+2x Overpower (blue)
+2x Provoke (blue)
+3x Trot Along (blue)
+2x Warrior's Valor (blue)
